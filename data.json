@@ -1,0 +1,44 @@
+[
+{
+    "nome": "JavaScript",
+    "descrição": "o JS é a linguagem da web.",
+    "ano": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+},
+{
+    "nome": "Python",
+    "descrição": "O Python é a linguagem da ciência de dados e IA.",
+    "ano": 1991,
+    "link": "https://docs.python.org/pt-br/3.14/"
+},
+{
+    "nome": "Java",
+    "descrição": "Java é uma linguagem de programação de alto nível, orientada a objetos e multiplataforma.",
+    "ano": 1995,
+    "link": "https://docs.oracle.com/en/java/"
+},
+{
+    "nome": "C#",
+    "descrição": "C# é uma linguagem de programação moderna, orientada a objetos e desenvolvida pela Microsoft.",
+    "ano": 2000,
+    "link": "https://learn.microsoft.com/en-us/dotnet/csharp/"
+},
+{
+    "nome": "Go",
+    "descrição": "Go (ou Golang) é uma linguagem de programação compilada e concorrente, criada pelo Google.",
+    "ano": 2009,
+    "link": "https://go.dev/doc/"
+},
+{
+    "nome": "TypeScript",
+    "descrição": "TypeScript é um superconjunto de JavaScript que adiciona tipagem estática opcional à linguagem.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/docs/handbook/intro.html"
+},
+{
+    "nome": "Rust",
+    "descrição": "Rust é uma linguagem de programação de sistemas que se concentra em segurança, velocidade e concorrência.",
+    "ano": 2010,
+    "link": "https://doc.rust-lang.org/book/"
+}
+]
